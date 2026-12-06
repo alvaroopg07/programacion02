@@ -10,6 +10,14 @@ public class While3 {
 			System.out.println(num);
 			num++;
 		}
+		System.out.println();
+		
+		while (num<=20) {
+			if (num %3==0) {
+				System.out.println(num);
+			}
+			num++;
+		}
 	}
 
 }

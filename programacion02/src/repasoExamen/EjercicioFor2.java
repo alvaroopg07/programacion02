@@ -9,6 +9,13 @@ public class EjercicioFor2 {
 				System.out.println(i);
 			}
 		}
+		System.out.println();
+		
+		int contador=0;
+		for (int i = 1; i < 11; i++) {
+			contador=contador+i;
+		}
+		System.out.println(contador);
 	}
 
 }
